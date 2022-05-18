@@ -11,7 +11,7 @@
 
 # Testovací scénáře
 
-## :door: [Testy vstupů]()
+## :door: [Testy vstupů](https://github.com/AnnaKachmasheva/TS1_SP_Spaceships/wiki/Testy-vstup%C5%AF)
 
 
 ## :roller_coaster: [Testy průchodů]()
