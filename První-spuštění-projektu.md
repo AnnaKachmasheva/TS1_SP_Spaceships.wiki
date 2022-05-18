@@ -2,6 +2,7 @@
 
 
 2. Vpravo v záložce Maven klikněte na Stáhnout zdroje a dokumentaci a stáhněte si zdrojový kód a dokumentaci použitých frameworků.
+
 ![image](https://user-images.githubusercontent.com/87754681/169140966-3ce1a9f9-3d8a-489d-af87-1317aa1afcc1.png)
 
 3. Nainstalujte server MySQL. 
