@@ -5,7 +5,7 @@
 
 ### :runner: [První spuštění projektu](https://github.com/AnnaKachmasheva/TS1_SP_Spaceships/wiki/Prvn%C3%AD-spu%C5%A1t%C4%9Bn%C3%AD-projektu)
 
-## :dart: [Testovací strategie]()
+## :dart: [Testovací strategie](https://github.com/AnnaKachmasheva/TS1_SP_Spaceships/wiki/Testovac%C3%AD-strategie)
 
 ---
 
