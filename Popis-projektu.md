@@ -30,7 +30,7 @@ kde:
 
 1. **Vytvoření nové lodi**
 
-![image](uploads/e5057828c72121aab7ffe28ed7d5fc4d/image.png)
+![image](https://user-images.githubusercontent.com/87754681/169139193-42ded332-cad1-4a9f-b0fc-af1afe0a49d4.png)
 
 - URL
 
@@ -100,7 +100,9 @@ kde:
      Pokud loď není v databázi nalezena nebo hodnota id není platná, dojde k chybě s kódem 400.
 3. **Změna vlastností existující lodi**
 
-   ![image](uploads/673ed50cb2399cd326af1c7fe1b1426c/image.png)
+   
+   ![image](https://user-images.githubusercontent.com/87754681/169139380-86ae18c4-0fb8-4fe8-84a3-dd9c100d5cdf.png)
+   
    - URL
 
      _/ships/{id}_
@@ -147,7 +149,7 @@ kde:
      + Pokud loď není nalezena v BD nebo pokud hodnota id není platná, pak bude chyba s kódem 400.
 4. **Odstranění lodi**
 
-![image](uploads/2a26d93bd42459d18c1403332001260a/image.png)
+![image](https://user-images.githubusercontent.com/87754681/169139644-6672da26-f8f5-4d52-943e-b93ff82201ec.png)
 
 - URL
 
@@ -241,7 +243,7 @@ kde:
 
 1. **Vytvoření nové objednávky**
 
-![image](uploads/f5dd2d3f7619eb1d986d5bab63d472bb/image.png)
+![image](https://user-images.githubusercontent.com/87754681/169139714-f93099fb-e94a-4167-b29c-64fe6276146b.png)
 
 - URL
 
@@ -324,13 +326,9 @@ Content: [
 
 3. **Změna vlastností existující objednávky**
 
-<div>
-
-<span dir="">![](/kachmann/ts1_sp/-/wikis/uploads/673ed50cb2399cd326af1c7fe1b1426c/image.png)</span>
+![image](https://user-images.githubusercontent.com/87754681/169139902-eef55bbb-f3e3-4fc5-a890-637f1c12fd9f.png)
 
 * URL
-
-</div>        
 
   _/orders/{id}/_
 
@@ -383,12 +381,7 @@ Content: [
   * Pokud objednávka není nalezena v BD nebo pokud hodnota id není platná, pak bude chyba s kódem 400.
 
 2. **Odstranění objednávky**
-
-<div>
-
-![image](uploads/c1515bb3f03ef8143719357b37784aec/image.png)
-
-</div>*  
+  
 *  URL
 
  _ /orders/{id}/_
@@ -409,8 +402,6 @@ Content: [
   * Pokud objednávka není nalezena v BD nebo pokud hodnota id není platná, pak bude chyba s kódem 400.
 
 5. **Získání seznamu všech existujících objednávek**
-
-![image](uploads/7622776be720696f40b9db1d0ab47dc6/image.png)
 
 * URL
 
