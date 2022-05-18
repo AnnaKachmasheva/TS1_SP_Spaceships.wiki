@@ -14,7 +14,7 @@
 ## :door: [Testy vstupů](https://github.com/AnnaKachmasheva/TS1_SP_Spaceships/wiki/Testy-vstup%C5%AF)
 
 
-## :roller_coaster: [Testy průchodů]()
+## :roller_coaster: [Testy průchodů](https://github.com/AnnaKachmasheva/TS1_SP_Spaceships/wiki/Testy-pr%C5%AFchod%C5%AF)
 
 
 ## :bookmark_tabs: [Detailní testovací scénáře]()
