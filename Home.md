@@ -1,6 +1,6 @@
 # Návrh testovací strategie
 
-## :pencil: [Popis-projektu]()
+## :pencil: [Popis-projektu](https://github.com/AnnaKachmasheva/TS1_SP_Spaceships/wiki/Popis-projektu)
 
 
 ### :runner: [První spuštění projektu]()
