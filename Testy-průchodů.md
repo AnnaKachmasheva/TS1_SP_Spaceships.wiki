@@ -56,4 +56,4 @@ Procesní testy z diagramy s TDL 2.
 
 ![image](https://user-images.githubusercontent.com/87754681/169142485-675f1cf2-c97d-4fe0-9f3b-ef27966a2f4b.png)
 
-![image](https://user-images.githubusercontent.com/87754681/169142548-9e823d7d-d952-4967-a85a-31ff4a2191e2.png)1. 
+![image](https://user-images.githubusercontent.com/87754681/169142548-9e823d7d-d952-4967-a85a-31ff4a2191e2.png)
